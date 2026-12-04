@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+        <link href="css/style.css" rel="stylesheet"/>
+        <script src="js/script.js" defer></script>
+    </head>
+
+    <body>
+		<header class="site-header">
+			<div class="container text-center">
+				<h1>Cult of the Lamb - Doctrines</h1>
+				<p class="tagline">"Open your Holy Doctrine to the Commandments you've preached."</p>
+			</div>
+		</header>
+		<nav aria-label="Main navigation" class="navbar navbar-expand-lg navbar-dark site-nav">
+			<div class="container">
+				<a class="navbar-brand" href="index.html">Cult of the Lamb Guide</a>
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavigation" aria-controls="mainNavigation" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="mainNavigation">
+					<ul class="navbar-nav ms-auto">
+						<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+						<li class="nav-item"><a class="nav-link" href="doctrines.html">Doctrines</a></li>
+						<li class="nav-item"><a class="nav-link" href="campcare.html">Cult Care</a></li>
+						<li class="nav-item"><a class="nav-link" href="crusade.html">Crusades</a></li>
+						<li class="nav-item"><a class="nav-link" href="feedback.html">Feedback</a></li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+
+        <main class="container page-content" id="main-content">
+            <section id="doctrine-intro">
+                <h2>What are doctrines?</h2>
+                <p>
+                    Doctrines are permanent upgrades to your cult, giving followers new traits, unlocking new 
+                    rituals and building, and more. 
+                </p>
+                <p>
+                    In general, doctrines (without DLCs installed) are divided into 5 categories: Sustenance, Afterlife, 
+                    Work & Worship, Law & Order, and Possessions. Each time you proclaim a doctrine, you must pick between 
+                    one of two provided choices. Proclaiming a doctrine consumes a Commandment Stone and starts a cooldown 
+                    timer that must run out before you can proclaim another. In addition to the five categories, there are 
+                    also 10 additional doctrines unlocked through gameplay progression or quests. They do not require a 
+                    Commandment Stone, aren't affected by the cooldown, and some don't even involve any choice.
+                </p>
+                <p>
+                    Because doctrines are permanent, choosing one over the other can have a lasting and significant effect 
+                    on your gameplay. Below is a breakdown of each of doctrine decision you will have to make in the game 
+                    according to category and order of appearance (tiers), along with tactical considerations behind each.
+                </p>
+            </section>
+
+            
+			<nav aria-label="Doctrines page navigation" class="toc">
+				<h2>Jump to a Section</h2>
+				<div class="d-flex flex-wrap gap-2">
+				<a class="btn btn-outline-dark btn-sm" href="#doctrine-intro">Overview</a>
+				<a class="btn btn-outline-dark btn-sm" href="#sustenance">Sustenance</a>
+				<a class="btn btn-outline-dark btn-sm" href="#afterlife">Afterlife</a>
+				<a class="btn btn-outline-dark btn-sm" href="#work-worship">Work & Worship</a>
+				<a class="btn btn-outline-dark btn-sm" href="#law-order">Law & Order</a>
+				<a class="btn btn-outline-dark btn-sm" href="#possessions">Possessions</a>
+				</div>
+			</nav>
+
+            <div class="subsection">
+                <h2>Sustenance</h2>
+                <button id="toggleSustenance" type="button" class="collapse-btn">Hide</button>
+            </div>            
+            <section id="sustenance">
+                <p class="tagline">"Instruct them on the liturgies surrounding their daily bread."</p>
+                <div class="grid">
+                    <section class="doctrine-tier">
+                        <h3>Tier 1: Feast or fast?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Ritual Fast</h3>
+                        <img src="img/doctrines/Ritual_Fast.png" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple to declare a fast. Followers will not 
+                            eat or be hungry for 3 days.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Feasting Ritual</h3>
+                        <img src="img/doctrines/Feasting_Ritual.png" class="doctrine-img">
+                        <p>
+                            Unlock the Feasting Ritual. Throw a grand feast for your Followers 
+                            to refill their hunger and gain +25 Faith!
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Ritual Fast: Because followers cannot cook their own meals without a kitchen, performing
+                                a Ritual Fast can ensure Followers do not starve to death during long Crusades. It can 
+                                also be a decent way to buy time to find more food if you are running low.  
+                            </li>
+                            <li>
+                                Feasting Ritual: Because the ritual costs bones instead of food, the Feasting Ritual can 
+                                be a way to briefly fill your cult's hunger bar without spending any actual food and gaining 
+                                Faith in the process. 
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 2: Food of the predator, or food of the prey?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Cannibal Trait</h3>
+                        <img src="img/doctrines/Cannibal_Trait.png" class="doctrine-img">
+                        <p>
+                            All Cult members will gain the Cannibal Trait. +5 Faith when eating a meal made from Follower 
+                            meat.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Grass Eater Trait</h3>
+                        <img src="img/doctrines/Grass_Eater_Trait.png" class="doctrine-img">
+                        <p>
+                            All Cult members will gain the Grass Eater Trait. No negative Faith when a Follower eats a 
+                            meal made from grass.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Cannibal Trait: This allows the player to get all of the benefits of 
+                                Minced Follow Meat (the loyalty bonus and the curing of dissenters) 
+                                along with an addition to faith. Furthermore, the Cannibal Trait 
+                                removes the faith penalty from butchering corpses, which reduces the 
+                                need to make body pits and allows you to take back necklaces without 
+                                suffering the penalty associated with looting a wrapped corpse. 
+                            </li>
+                            <li>
+                                Grass Eater Trait: Because grass is present in every crusade, this 
+                                can be an easy way to acquire food without suffering a penalty for 
+                                feeding the cult grass. Additionally, there is no way to burn a 
+                                grass meal, so making them at the cooking fire can be fast and easy.
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 3: Bounty of the land, or of the sea?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Ritual of the Harvest</h3>
+                        <img src="img/doctrines/Ritual_of_the_Harvest.png" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple that causes all seeds to immediately 
+                            be ready for harvest.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Ritual of the Ocean's Bounty</h3>
+                        <img src="img/doctrines/Ritual_of_the_Ocean_Bounty.png" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple which for 2 days will make special 
+                            fish more likely to appear while fishing. You will also catch double fish.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Ritual of the Harvest: Can be a good way to speed up farming, especially 
+                                if you have time-sensitive food-based follower quests ongoing, or need 
+                                mushrooms for a brainwashing ritual because you need to lock Faith at max
+                                and cannot wait for them to grow naturally.
+                            </li>
+                            <li>
+                                Ritual of the Ocean's Bounty: Many rare fish essential to quests and 
+                                recipes are nearly impossible to acquire without this ritual in effect, 
+                                so it can be a good investment for the Fish Man's talisman quest and 
+                                future sea food follower quests.
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 4: Enlightenment through discipline, or the release of inhibition?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Substances Encouraged</h3>
+                        <img src="img/doctrines/Substances_Encouraged.png" class="doctrine-img">
+                        <p>
+                            All Cult members will gain the Substances Encouraged Trait. 
+                            Gain 20 Faith when Brainwashing Ritual is performed.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Belief in Prohibition Trait</h3>
+                        <img src="img/doctrines/Belief_in_Prohibition_Trait.png" class="doctrine-img">
+                        <p>
+                            All Cult members will gain the Prohibitionist Trait. Increase work speed and devotion 
+                            generation by 10% but 50% chance of Followers becoming sick after the Brainwashing Ritual.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Substances Encouraged: While this does not initially seem useful, as the Brainwashing 
+                                Ritual locks Faith at max for three days, when the ritual wears off the cult's Faith 
+                                returns to its previous value. For example, if the ritual was performed while Faith was 
+                                at 60, it will return to 60 when the ritual's effects expire. Therefore, this can be 
+                                helpful in increasing the Faith value the cult reverts to after the ritual is over.
+                            </li>
+                            <li>
+                                Belief in Prohibition: The cost of 50% chance of followers getting sick is a hefty one, 
+                                as this means both after the ritual is initially performed and when it wears off. 
+                                However, if you only use the Brainwashing Ritual rarely, the 10% increase in work and 
+                                devotion speed can make up for it.
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+            </section>
+
+            <div class="subsection">
+                <h2>Afterlife</h2>
+                <button id="toggleAfterlife" type="button" class="collapse-btn">Hide</button>
+            </div>
+            <section id="afterlife">
+                <p class="tagline">"Reassure them that death is not the end."</p>
+
+                <div class="grid">
+                    <section class="doctrine-tier">
+                        <h3>Tier 1: The necessity of sacrifice, or the comfort of the afterlife?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Belief in Sacrifice Trait</h3>
+                        <img src="img/doctrines/Belief_in_Sacrifice_Trait.webp" class="doctrine-img">
+                        <p>
+                            All Cult members gain the Belief in Sacrifice Trait. +20 Faith when 
+                            another Cult member is sacrificed.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Belief in Afterlife Trait</h3>
+                        <img src="img/doctrines/Belief_in_Afterlife_Trait.webp" class="doctrine-img">
+                        <p>
+                            All Cult members gain the Belief in Afterlife Trait. Only lose -5 Faith 
+                            when a Follower dies instead of -20.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Belief in Sacrifice: This will allow you to eliminate undesirable
+                                followers while gaining faith instead of taking a penalty to it. Additionally, it
+                                also modifies the Ascend Follower Ritual to give you extra bones and follower meat.
+                            </li>
+                            <li>
+                                Belief in Afterlife: This minimizes the penalty for Followers of other causes, such 
+                                as old age, sickness, starvation, or unsuccessful missions. This can be ideal if you 
+                                are away from the cult or do not have a ritual to get rid of the follower beforehand.
+                                Additonally, Followers will no longer vomit when they see corpses unless they have 
+                                the Germaphobe or Terrified of Death trait. 
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 2: Lay the dead to rest, or their service is not yet over?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Ritual of Resurrection</h3>
+                        <img src="img/doctrines/Ritual_of_Resurrection.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple that allows you to bring a dead Follower back to life.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Funeral</h3>
+                        <img src="img/doctrines/Funeral.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple to conduct a funeral for a recently passed Follower. 
+                            Gain 20 Faith.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Ritual of Resurrection: This can be essential to harboring powerful followers, as 
+                                resurrected followers have the same loyalty level they died with. High loyalty 
+                                levels improve their performance in anything from work to devotion generation, 
+                                and at level 10 and beyond they can be made into disciples which have even more 
+                                uses around the cult, so anything that keeps high-level followers around longer is 
+                                a good investment. However, sometimes Resurrection Rituals result in catatonic or 
+                                cursed followers, so it is best to keep some crystal shards on hand to cure them 
+                                before they become a problem.
+                            </li>
+                            <li>
+                                Funeral: In addition to the Faith boost, when this ritual is performed, the 
+                                corresponding body pit or crypt (assuming the follower has been buried) will bloom 
+                                with flowers and generate harvestable devotion that regenerates over time. This 
+                                way, every time a follower is buried, they can become a resource for devotion. 
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 3: A drain on our resources or keepers of wisdom?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Respect Your Elders</h3>
+                        <img src="img/doctrines/Respect_Your_Elders_Trait.webp" class="doctrine-img">
+                        <p>
+                            All Cult members will gain the Respect Your Elders Trait. Followers receive 
+                            +5 Faith for every Elder Follower in the cult.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Good Die Young</h3>
+                        <img src="img/doctrines/The_Good_Die_Young_Trait.webp" class="doctrine-img">
+                        <p>
+                            All Cult members will gain the Good Die Young Trait. Gain 10 Faith if an elder 
+                            is sacrificed, murdered, or consumed, but lose 20 Faith if an elder dies naturally.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Respect Your Elders: When followers become elderly, they cease to work or worship. 
+                                With this trait, reaching elderly age can still provide a benefit through the Faith 
+                                bonus despite losing that follower's labor.
+                            </li>
+                            <li>
+                                Good Die Young: This can be good if you remove elderly followers frequently, but the 
+                                increased penalty can make it risky. Ensure you have ways to reliably dispose of elderly
+                                followers if you pick this, or the Faith penalties start adding up fast. 
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 4: Return to the earth or preserve our earthly remains?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Return to the Earth</h3>
+                        <img src="img/doctrines/Return_to_the_Earth.webp" class="doctrine-img">
+                        <p>
+                            Unlocks Natural Burial Building. The corpses of the dead Followers may 
+                            return to the earth by becoming fertiliser.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Grieve the Fallen</h3>
+                        <img src="img/doctrines/Grieve_the_Fallen.webp" class="doctrine-img">
+                        <p>
+                            Unlocks the Grave building. Gain 2 Faith when Followers grieve at the Grave.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Return to the Earth: This can provide a way to get rid of bodies that does 
+                                not require the creation of more body pits or crypts and without risking 
+                                the Faith loss from butchering (assuming the Cannibal Trait is not present). 
+                            </li>
+                            <li>
+                                Grieve the Fallen: When encountering a grave, followers will stop and pay 
+                                respects, which boosts your Faith by 2. If you strategically place graves 
+                                where followers frequent, every single follower passing said grave will boost 
+                                the Faith of your cult, making this an easy way to ensure higher Faith levels.
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+            </section>
+
+            <div class="subsection">
+                <h2>Work & Worship</h2>
+                <button id="toggleWorkWorship" type="button" class="collapse-btn">Hide</button>
+            </div>            
+            <section id="work-worship">
+                <p class="tagline">"Have them proffer both labour and love."</p>
+
+                <div class="grid">
+                    <section class="doctrine-tier">
+                        <h3>Tier 1: What makes a virtuous Follower?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Faithful Trait</h3>
+                        <img src="img/doctrines/Faithful_Trait.webp" class="doctrine-img">
+                        <p>
+                            All cult members will gain the Faithful Trait. Generate Devotion 15% faster.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Industrious Trait</h3>
+                        <img src="img/doctrines/Industrious_Trait.webp" class="doctrine-img">
+                        <p>
+                            All Cult members gain the Industrious Trait. Increase work speed by 15%.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Faithful Trait: Because you unlock buildings through devotion, this 
+                                can be a good choice if you want to prioritize upgrades.
+                            </li>
+                            <li>
+                                Industrious Trait: This will allow you to get resources faster, so it 
+                                might be a good choice if you tend to run low often.
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 2: Are great leaders <em>loved</em> or <em>feared</em>?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Inspire</h3>
+                        <img src="img/doctrines/Inspire.webp" class="doctrine-img">
+                        <p>
+                            Inspire a Follower to significantly increase their Loyalty. 
+                            Replaces the Bless action.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Intimidate</h3>
+                        <img src="img/doctrines/Intimidate.webp" class="doctrine-img">
+                        <p>
+                            Intimidate a Follower to slightly increase their Loyalty as 
+                            well as make them work +10% harder for 2 days. Replaces the Bless action
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Inspire: Because of its boost to loyalty, this can help create high-level followers 
+                                quickly.
+                            </li>
+                            <li>
+                                Intimidate: Although it does not grant the loyalty bonus of Inspire, the increase 
+                                in productivity can be worth it. However, since the Sins of the Flesh update, using 
+                                Intimidate now has the chance to give followers the Coward trait, which can be less 
+                                than ideal.
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 3: Simple, everyday actions or grand, everlasting monuments?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>The Glory of Contruction</h3>
+                        <img src="img/doctrines/The_Glory_of_Construction.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple that will immediately build all structures currently under construction.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Ritual of Enlightenment</h3>
+                        <img src="img/doctrines/Ritual_of_Enlightenment.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple that will temporarily increase devotion generation speed at your shrine by 20% for 3 days.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                The Glory of Construction: If you have too few followers available to build or if the 
+                                building needs to get built immediately, this can be a good way to skip the time 
+                                delay building usually requires.
+                            </li>
+                            <li>
+                                Ritual of Enlightenment: Because devotion is used to unlock new buildings, this can 
+                                be a great way to acquire upgrades in a short period of time. 
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 4: Does one find peace in rest or glory in labour?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Glory Through Toil</h3>
+                        <img src="img/doctrines/Glory_Through_Toil_Ritual.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple which allows your Followers to work 
+                            through 3 days and nights without getting tired.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Holy Day</h3>
+                        <img src="img/doctrines/Holy_Day.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple declaring a day of rest. Your Followers 
+                            will not work that day and gain +80 Faith.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Glory Through Toil: If you need a lot of work done at once, this is a good way to do it.
+                            </li>
+                            <li>
+                                Holy Day: Because of the massive boost in faith, this can act as an easy way to replenish 
+                                a huge hit to faith. 
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+            </section> 
+
+            <div class="subsection">
+                <h2>Law & Order</h2>
+                <button id="toggleLawOrder" type="button" class="collapse-btn">Hide</button>
+            </div>            
+            <section id="law-order">
+                <p class="tagline">"Teach them the true meaning of obedience."</p>
+
+                <div class="grid">
+                    <section class="doctrine-tier">
+                        <h3>Tier 1: Punish sin, or celebrate virtue?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Murder Follower</h3>
+                        <img src="img/doctrines/Murder_Follower.webp" class="doctrine-img">
+                        <p>
+                            Unlocks the Murder Follower action. A simple solution 
+                            to many problems, but some followers may find this upsetting...if 
+                            they're awake to witness it.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Ascend Follower Ritual</h3>
+                        <img src="img/doctrines/Ascend_Follower_Ritual.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple in which you can ascend a Follower's 
+                            spirit to a higher plane of existence. All Followers gain Loyalty.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Murder Follower: This can be a very reliable way to get rid of unwanted followers, 
+                                especially spies. However, the Faith reduction of -40 caused by witnesses can be 
+                                troublesome, especially because followers with the Night Owl trait or a Moon Necklace 
+                                are guaranteed not to sleep during the night. Murders committed during the day 
+                                are automatically considered "witnessed" by default and given the penalty, so be careful
+                                when you commit the dead and keep in mind that the cover of darkness is not always enough 
+                                on its own.
+                            </li>
+                            <li>
+                                Ascend Follower: This is one of the only rituals that raises the loyalty of everyone in the cult, 
+                                which can be quite useful for leveling followers up. Additionally, it acts as a way to remove a 
+                                follower and get a bonus rather than a penalty for doing so.
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 2: Is all fair in love and war?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Ritualistic Fight Pit</h3>
+                        <img src="img/doctrines/Ritualistic_Fight_Pit.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple in which two followers 
+                            fight to the death - unless you're feeling merciful...
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Wedding</h3>
+                        <img src="img/doctrines/Wedding.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple so you can marry one of your Followers. Gain 30 Faith.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Ritualistic Fight Pit: When the ritual is performed, if you allow the victor to 
+                                kill the loser, then the victor receives a loyalty bonus. Conversely, if 
+                                you order the victor to spare the loser, it is the loser who receives a boost in 
+                                loyalty. This can make Fight Pits a way to farm higher level followers or get rid 
+                                of followers while leveling up others. However, too many fight pits with the same 
+                                follower risks them acquiring the Hot-Headed Trait and starting fights outside of 
+                                the ritual.
+                            </li>
+                            <li>
+                                Wedding: Every married follower has an additional interaction that allows you to kiss 
+                                them, which increases their loyalty. Additionally, when sacrificed on crusades, 
+                                married followers give blue hearts alongside red. However, if a married follower is 
+                                not polyamorous, you lose Faith whenever you marry someone else and the married 
+                                follower also has the chance to pick up negative traits such as Jealous Spouse, so be 
+                                careful of how many spouses you acquire. 
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 3: Are none above the law?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Belief in Original Sin Trait</h3>
+                        <img src="img/doctrines/Belief_in_Original_Sin_Trait.webp" class="doctrine-img">
+                        <p>
+                            All are born guilty. Reduced faith loss when putting a Follower in jail who is not dissenting.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Belief in Absolution Trait</h3>
+                        <img src="img/doctrines/Belief_in_Absolution_Trait.webp" class="doctrine-img">
+                        <p>
+                            Freedom above all else. Every day that begins without anyone in prison, gain +10 Faith.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Belief in Original Sin Trait: This can offer solutions to followers who would be 
+                                problematic to leave wandering the cult despite not being dissenters, such as 
+                                cursed followers still in need of curing. Do keep in mind it does not eliminate 
+                                the Faith loss entirely, however.
+                            </li>
+                            <li>
+                                Belief in Absolution Trait: So long as you keep followers out of jail, this is a 
+                                guaranteed Faith bonus every single day.
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 4: Faith through devotion, or faith through donation?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Loyalty Enforcer</h3>
+                        <img src="img/doctrines/Loyalty_Enforcer.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple in which you appoint a Follower as your Loyalty 
+                            Enforcer, tasked with patrolling the Cult and raising the Loyalty of your 
+                            Followers.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Tax Enforcer</h3>
+                        <img src="img/doctrines/Tax_Enforcer.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple in which you appoint a Follower as your Tax Enforcer, 
+                            tasked with collecting Coin from other Cult members.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Loyalty Enforcer: This is a good way to farm higher level followers 
+                                without interacting with them yourself.
+                            </li>
+                            <li>
+                                Tax Enforcer: While Extort Tithes exists if you picked it, this removes 
+                                the hassle of collecting money from followers individually.
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+            </section> 
+
+            <div class="subsection">
+                <h2>Possessions</h2>
+                <button id="togglePossessions" type="button" class="collapse-btn">Hide</button>
+            </div> 
+            <section id="possessions">
+                <p class="tagline">"Preach on the value of earthly goods."</p>
+
+                <div class="grid">
+                    <section class="doctrine-tier">
+                        <h3>Tier 1: Is money the root of all evil, or is the true evil withholding it from <em>me</em>?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Extort Tithes</h3>
+                        <img src="img/doctrines/Extort_Tithes.webp" class="doctrine-img">
+                        <p>
+                            Unlocks the Extort Tithes Follower Action. Collect Coin from a Follower once a day.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Bribe Follower</h3>
+                        <img src="img/doctrines/Bribe_Follower.webp" class="doctrine-img">
+                        <p>
+                            Unlocks Bribe Follower Follower Action. Bribe a Follower with 3x Coin to increase their Loyalty.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Extort Tithes: This can be an easy way to get coin and means 
+                                that with more followers you acquire more profit.
+                            </li>
+                            <li>
+                                Bribe Follower: This can make farming high level followers possible 
+                                once a day so long as you have the funds to do it.
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 2: Private worship or communal ceremony?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Belief in Materialism Trait</h3>
+                        <img src="img/doctrines/Belief_in_Materialism_Trait.webp" class="doctrine-img">
+                        <p>
+                            All Cult members will gain the Materialistic Trait. Gain Faith when building better sleeping quarters.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Belief in False Idols Trait</h3>
+                        <img src="img/doctrines/Belief_in_False_Idols_Trait.webp" class="doctrine-img">
+                        <p>
+                            All Cult members will gain the False Idols Trait. Gain more Faith when placing a decoration building. 
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Belief in Materialism Trait: Because you are likely to build better sleeping quarters anyway 
+                                because they are less likely to break, choosing this option can ensure you get a little faith 
+                                bonus whenever you do so.
+                            </li>
+                            <li>
+                                Belief in False Idols Trait: Decorations (except trophies) tend to be rather cheap, so this 
+                                can be a rather cost-effective way of boosting faith whenever it's low. Moreover, the faith 
+                                boost does not depend on the cost of the decoration, so even the cheapest decoration will 
+                                provide the same benefit.
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 3: Exaltation of the self or of the devoted?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Alms for the Poor</h3>
+                        <img src="img/doctrines/Alms_for_the_Poor.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your Temple in which you distribute Coin to all 
+                            Followers to increase their Loyalty. You will also gain +10 Faith.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Ritual of Enrichment</h3>
+                        <img src="img/doctrines/Ritual_of_Enrichment.webp" class="doctrine-img">
+                        <p>
+                            Perform a Ritual at your temple in which all Followers donate Coin to you.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Alms for the Poor: This can be a way to increase loyalty across the entire cult to level them up and 
+                                even receive a faith boost in the process.
+                            </li>
+                            <li>
+                                Ritual of Enrichment: When money is tight, you can replenish your savings so long as you have followers 
+                                in your cult to take from.
+                            </li>
+                        </ul>
+                    </section>
+
+                    <section class="doctrine-tier">
+                        <h3>Tier 4: Worldly possessions mean everything, or nothing?</h3>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Sacral Architecture</h3>
+                        <img src="img/doctrines/Sacral_Architechture_Trait.webp" class="doctrine-img">
+                        <p>
+                            All Cult members will gain the Sacral Arcitechture Trait. 
+                            When a new building is constructed, gain +5 Faith.
+                        </p>
+                    </section>
+                    <section class="doctrine-box">
+                        <h3>Devotee Trait</h3>
+                        <img src="img/doctrines/Devotee_Trait.webp" class="doctrine-img">
+                        <p>
+                            All Cult members will gain the Devotee Trait. Gain more Faith when delivering a Sermon.
+                        </p>
+                    </section>
+                    <section class="doctrine-tactics">
+                        <h3>Tactical Considerations</h3>
+                        <ul>
+                            <li>
+                                Sacral Architecture: With this, any time you create a building, you can boost faith along with it. 
+                                If you have the resources, you could even contruct and deconstuct the same building multiple times, 
+                                and (because the Faith boost does not repend on the cost of materials) you can even use one that is 
+                                relatively cheap to make. 
+                            </li>
+                            <li>
+                                Devotee Trait: Sermons can be performed once a day, so this trait means you can improve your faith 
+                                by a decent margin daily and without using resources.
+                            </li>
+                        </ul>
+                    </section>
+                </div>
+            </section>
+
+        </main>
+    </body>
+</html>
